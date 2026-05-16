@@ -1,0 +1,11 @@
+{
+  "name": "day-genie",
+  "version": "1.0.0",
+  "description": "Day Genie – Smart Route & Time Optimization System",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "ml": "cd ml-service && uvicorn main:app --reload --port 8000",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
