@@ -1,10 +1,13 @@
 node_modules/
 .env
+.env.local
+.env.production
 *.log
 dist/
 build/
 __pycache__/
 *.pyc
 venv/
-.env.local
 ml-service/models/*.joblib
+backend/.env
+frontend/.env
